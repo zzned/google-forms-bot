@@ -1,8 +1,8 @@
-# 🤖 Google Forms Automation Bot
+# Google Forms Automation Bot
 
 A Python bot that automatically fills and submits Google Forms using **Selenium**, eliminating manual data entry entirely.
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **Python 3**
 - **Selenium** — browser automation
